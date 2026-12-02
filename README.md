@@ -25,7 +25,7 @@
 > 💬 _"Aprendo construyendo y experimentando."_
 
 - 🎓 Cursando **2º de DAW**, aprendiendo las bases sólidas de la programación
-- 🌱 Ahora mismo practico con **PHP**, **Java** y **Docker**
+- 🌱 Ahora mismo practico con **PHP**, **Java**, **Docker** y herramientas de **IA local**
 - 🎯 Objetivo: ser un **buen programador**, con criterio y buenas prácticas, y seguir creciendo sin cerrarme puertas
 - 🌍 **Idiomas:** 🇪🇸 Español (nativo) · 🇬🇧 Inglés (básico-intermedio, leo documentación técnica a diario)
 
@@ -35,11 +35,11 @@
 
 <p align="center">
   <img src="https://media1.tenor.com/m/2zbYc8DFHPUAAAAd/marty-supreme.gif" width="45%" alt="Marty Supreme"/>
-  <img src="https://media1.tenor.com/m/08nSzJF021EAAAAd/adaptation-bag-secured.gif" width="45%" alt="Isagi Yoichi"/>
+  <img src="https://media1.tenor.com/m/YEAmBb1UZzwAAAAd/adapt-adapt-isagi.gif" width="45%" alt="Isagi Yoichi"/>
 </p>
 
-- 👑 **Ego:** Creo que es importante querer hacer las cosas mejor y no conformarse con que el codigo funcione.
-- 🎯 **Obsesión:** darle vueltas a un problema hasta que sale, aunque tarde mucho.Creo que cuando llegas a este punto de verdad tienes la mentalidad de un programador.
+- 👑 **Ego:** Creo que es importante querer hacer las cosas mejor y no conformarse con que el código funcione.
+- 🎯 **Obsesión:** darle vueltas a un problema hasta que sale, aunque tarde mucho. Creo que cuando llegas a este punto de verdad tienes la mentalidad de un programador.
 - 🔄 **Adaptabilidad:** aprender de cada proyecto y de cada error para cambiar la forma de resolver el siguiente.
 
 ---
@@ -54,6 +54,24 @@
   <img src="https://img.shields.io/badge/Oracle_Database-D97757?style=for-the-badge&logo=oracle&logoColor=white&labelColor=3D2B1F" alt="Oracle Database"/>
   <img src="https://img.shields.io/badge/XML_%C2%B7_XSD_%C2%B7_XPath-6F4E37?style=for-the-badge&logo=w3c&logoColor=F4EDE4" alt="XML, XSD y XPath"/>
 </p>
+
+---
+
+## 🚀 Aprendiendo y explorando
+
+<p align="center">Nuevas tecnologías y herramientas que estoy integrando en mis proyectos y flujo de trabajo. 🧠</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Ollama-Modelos_Locales-D97757?style=for-the-badge&logo=ollama&logoColor=white&labelColor=3D2B1F" alt="Ollama"/>
+  <img src="https://img.shields.io/badge/APIs_de_IA-Integraci%C3%B3n-6F4E37?style=for-the-badge&logo=openai&logoColor=F4EDE4&labelColor=3D2B1F" alt="APIs de IA"/>
+  <img src="https://img.shields.io/badge/Obsidian-Segundo_Cerebro-D97757?style=for-the-badge&logo=obsidian&logoColor=white&labelColor=3D2B1F" alt="Obsidian"/>
+  <img src="https://img.shields.io/badge/MCP-Protocolos_de_Contexto-6F4E37?style=for-the-badge&logo=anthropic&logoColor=F4EDE4&labelColor=3D2B1F" alt="MCP"/>
+</p>
+
+- 🦙 **Ollama:** ejecución y experimentación con **modelos de IA en local**
+- 🤖 **APIs de IA:** integración de LLMs y asistentes inteligentes en aplicaciones reales
+- 🪨 **Obsidian:** organización de conocimiento técnico, apuntes y documentación en **Markdown**
+- 🔌 **Ecosistema IA y automatización:** explorando **MCP**, flujos híbridos y nuevas herramientas que irán sumándose al proyecto
 
 ---
 
@@ -90,7 +108,7 @@
   </tr>
   <tr>
     <td align="center" valign="top">
-     <h3> 🙈<a href="https://github.com/VarasKentaki/-Aplastatopos">Aplastatopos</a></h3>
+     <h3>🙈 <a href="https://github.com/VarasKentaki/-Aplastatopos">Aplastatopos</a></h3>
       <img src="https://img.shields.io/github/languages/top/VarasKentaki/-Aplastatopos?style=flat-square&color=D97757&labelColor=3D2B1F" alt="Lenguaje principal de -Aplastatopos"/><br/>
       <img src="https://img.shields.io/github/last-commit/VarasKentaki/-Aplastatopos?style=flat-square&color=6F4E37&labelColor=3D2B1F" alt="Último commit de -Aplastatopos"/><br/><br/>
       <a href="https://varaskentaki.github.io/-Aplastatopos/"><img src="https://img.shields.io/badge/Ver%20demo-%E2%86%92-D97757?style=for-the-badge&labelColor=3D2B1F" alt="Ver demo de Aplastatopos"/></a>
@@ -104,6 +122,7 @@
 
 - [ ] Mejorar mi **lógica y mi forma de resolver problemas** con proyectos completos
 - [ ] Seguir aprendiendo **lenguajes y tecnologías nuevas** sin prisa y con base
+- [ ] Integrar **Ollama**, **APIs de IA** y **Obsidian** en mis proyectos y flujo de estudio
 - [ ] Desplegar aplicaciones con **Docker** y **Apache**
 - [ ] Aplicar buenas prácticas con **Git, GitHub y GitLab**
 - [ ] Mejorar mi **inglés técnico**
