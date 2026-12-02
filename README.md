@@ -26,21 +26,9 @@
 
 - 🎓 Cursando **2º de DAW**, aprendiendo las bases sólidas de la programación
 - 🌱 Ahora mismo practico con **PHP**, **Java**, **Docker** y herramientas de **IA local**
-- 🎯 Objetivo: ser un **buen programador**, con criterio y buenas prácticas, y seguir creciendo sin cerrarme puertas
+- 🎯 Objetivo: ser un **buen programador**, con criterio y buenas prácticas, sin conformarme solo con que el código funcione
+- 🔥 Enfoque: constancia para resolver cada problema, aprendiendo de cada error para mejorar en el siguiente proyecto
 - 🌍 **Idiomas:** 🇪🇸 Español (nativo) · 🇬🇧 Inglés (básico-intermedio, leo documentación técnica a diario)
-
----
-
-## 🔥 Mi mentalidad
-
-<p align="center">
-  <img src="https://media1.tenor.com/m/2zbYc8DFHPUAAAAd/marty-supreme.gif" width="45%" alt="Marty Supreme"/>
-  <img src="https://media1.tenor.com/m/YEAmBb1UZzwAAAAd/adapt-adapt-isagi.gif" width="45%" alt="Isagi Yoichi"/>
-</p>
-
-- 👑 **Ego:** Creo que es importante querer hacer las cosas mejor y no conformarse con que el código funcione.
-- 🎯 **Obsesión:** darle vueltas a un problema hasta que sale, aunque tarde mucho. Creo que cuando llegas a este punto de verdad tienes la mentalidad de un programador.
-- 🔄 **Adaptabilidad:** aprender de cada proyecto y de cada error para cambiar la forma de resolver el siguiente.
 
 ---
 
@@ -62,16 +50,16 @@
 <p align="center">Nuevas tecnologías y herramientas que estoy integrando en mis proyectos y flujo de trabajo. 🧠</p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Ollama-Modelos_Locales-D97757?style=for-the-badge&logo=ollama&logoColor=white&labelColor=3D2B1F" alt="Ollama"/>
-  <img src="https://img.shields.io/badge/APIs_de_IA-Integraci%C3%B3n-6F4E37?style=for-the-badge&logo=openai&logoColor=F4EDE4&labelColor=3D2B1F" alt="APIs de IA"/>
-  <img src="https://img.shields.io/badge/Obsidian-Segundo_Cerebro-D97757?style=for-the-badge&logo=obsidian&logoColor=white&labelColor=3D2B1F" alt="Obsidian"/>
-  <img src="https://img.shields.io/badge/MCP-Protocolos_de_Contexto-6F4E37?style=for-the-badge&logo=anthropic&logoColor=F4EDE4&labelColor=3D2B1F" alt="MCP"/>
+  <img src="https://cdn.simpleicons.org/ollama/D97757" width="42" height="42" alt="Ollama"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/googlegemini/D97757" width="42" height="42" alt="APIs de IA - Gemini"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/anthropic/D97757" width="42" height="42" alt="APIs de IA - Anthropic"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/obsidian/D97757" width="42" height="42" alt="Obsidian"/>
 </p>
 
 - 🦙 **Ollama:** ejecución y experimentación con **modelos de IA en local**
 - 🤖 **APIs de IA:** integración de LLMs y asistentes inteligentes en aplicaciones reales
 - 🪨 **Obsidian:** organización de conocimiento técnico, apuntes y documentación en **Markdown**
-- 🔌 **Ecosistema IA y automatización:** explorando **MCP**, flujos híbridos y nuevas herramientas que irán sumándose al proyecto
+- ✨ **En evolución:** sumando nuevas herramientas y flujos de IA a medida que avanzan los proyectos
 
 ---
 
