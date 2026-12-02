@@ -35,10 +35,25 @@
 ## 🧰 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,php,html,css,js,mysql,apache,docker,git,github,gitlab,vscode,eclipse&perline=7&theme=dark" alt="Tech stack"/>
+  <img src="https://cdn.simpleicons.org/openjdk/D97757" width="40" height="40" alt="Java"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/php/D97757" width="40" height="40" alt="PHP"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/html5/D97757" width="40" height="40" alt="HTML5"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/css/D97757" width="40" height="40" alt="CSS3"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/javascript/D97757" width="40" height="40" alt="JavaScript"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/mysql/D97757" width="40" height="40" alt="MySQL"/>
 </p>
 
 <p align="center">
+  <img src="https://cdn.simpleicons.org/apache/D97757" width="40" height="40" alt="Apache"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/docker/D97757" width="40" height="40" alt="Docker"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/git/D97757" width="40" height="40" alt="Git"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/github/D97757" width="40" height="40" alt="GitHub"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/gitlab/D97757" width="40" height="40" alt="GitLab"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/eclipseide/D97757" width="40" height="40" alt="Eclipse"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/VS_Code-3D2B1F?style=for-the-badge&logo=visualstudiocode&logoColor=D97757" alt="VS Code"/>
   <img src="https://img.shields.io/badge/Oracle_Database-D97757?style=for-the-badge&logo=oracle&logoColor=white&labelColor=3D2B1F" alt="Oracle Database"/>
   <img src="https://img.shields.io/badge/XML_%C2%B7_XSD_%C2%B7_XPath-6F4E37?style=for-the-badge&logo=w3c&logoColor=F4EDE4" alt="XML, XSD y XPath"/>
 </p>
@@ -50,16 +65,23 @@
 <p align="center">Nuevas tecnologías y herramientas que estoy integrando en mis proyectos y flujo de trabajo. 🧠</p>
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/ollama/D97757" width="42" height="42" alt="Ollama"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/googlegemini/D97757" width="42" height="42" alt="APIs de IA - Gemini"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/anthropic/D97757" width="42" height="42" alt="APIs de IA - Anthropic"/>&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/obsidian/D97757" width="42" height="42" alt="Obsidian"/>
+  <img src="https://cdn.simpleicons.org/ollama/D97757" width="40" height="40" alt="Ollama"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/googlegemini/D97757" width="40" height="40" alt="APIs de IA - Gemini"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/anthropic/D97757" width="40" height="40" alt="APIs de IA - Anthropic"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/obsidian/D97757" width="40" height="40" alt="Obsidian"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/uptimekuma/D97757" width="40" height="40" alt="Uptime Kuma"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/postgresql/D97757" width="40" height="40" alt="PostgreSQL"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/tailwindcss/D97757" width="40" height="40" alt="Tailwind CSS"/>&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/laravel/D97757" width="40" height="40" alt="Laravel"/>
 </p>
 
 - 🦙 **Ollama:** ejecución y experimentación con **modelos de IA en local**
 - 🤖 **APIs de IA:** integración de LLMs y asistentes inteligentes en aplicaciones reales
 - 🪨 **Obsidian:** organización de conocimiento técnico, apuntes y documentación en **Markdown**
-- ✨ **En evolución:** sumando nuevas herramientas y flujos de IA a medida que avanzan los proyectos
+- 🐳 **Observabilidad en Docker:** **Dozzle** (logs en tiempo real) y **Uptime Kuma** (monitorización)
+- 🐘 **PostgreSQL:** bases de datos relacionales avanzadas
+- 🎨 **Tailwind CSS:** diseño rápido de interfaces modernas
+- 🧱 **Laravel** *(en exploración)*: desarrollo web estructurado con PHP
 
 ---
 
