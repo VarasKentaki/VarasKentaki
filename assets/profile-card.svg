@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 260" width="840" height="260" role="img" aria-label="Álvaro - VarasKentaki · Estudiante de 2º DAW">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E140F" />
+      <stop offset="55%" stop-color="#2B1E16" />
+      <stop offset="100%" stop-color="#3D2B1F" />
+    </linearGradient>
+
+    <radialGradient id="warmGlow" cx="76%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#D97757" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#6F4E37" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#2B1E16" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97757" stop-opacity="0.9" />
+      <stop offset="60%" stop-color="#6F4E37" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#3D2B1F" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="838" height="258" rx="16" ry="16" />
+    </clipPath>
+
+    <style>
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      }
+      .mono {
+        font-family: ui-monospace, SFMono-Regular, "Cascadia Code", "Fira Code", Consolas, monospace;
+      }
+      @keyframes blink {
+        0%, 48% { opacity: 1; }
+        50%, 100% { opacity: 0.15; }
+      }
+      @keyframes twinkleA {
+        0%, 100% { opacity: 0.25; }
+        50% { opacity: 0.85; }
+      }
+      @keyframes twinkleB {
+        0%, 100% { opacity: 0.75; }
+        50% { opacity: 0.2; }
+      }
+      @keyframes floatSteam {
+        0% { transform: translateY(0px); opacity: 0; }
+        25% { opacity: 0.55; }
+        80% { opacity: 0.25; }
+        100% { transform: translateY(-16px); opacity: 0; }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 0.55; r: 3.5; }
+        50% { opacity: 1; r: 4.5; }
+      }
+      .cursor { animation: blink 1.2s infinite; }
+      .w1 { animation: twinkleA 4.5s ease-in-out infinite; }
+      .w2 { animation: twinkleB 5.8s ease-in-out infinite; }
+      .w3 { animation: twinkleA 6.4s ease-in-out 1.4s infinite; }
+      .steam1 { animation: floatSteam 4.2s ease-in-out infinite; }
+      .steam2 { animation: floatSteam 4.2s ease-in-out 1.4s infinite; }
+      .steam3 { animation: floatSteam 4.2s ease-in-out 2.8s infinite; }
+      .status-dot { animation: pulseDot 2.8s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Card background & border -->
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="840" height="260" fill="url(#skyGrad)" />
+    <rect x="0" y="0" width="840" height="260" fill="url(#warmGlow)" />
+
+    <!-- Subtle decorative stars/embers -->
+    <circle cx="620" cy="44" r="1.3" fill="#F4EDE4" class="w1" />
+    <circle cx="695" cy="30" r="1.1" fill="#D97757" class="w2" />
+    <circle cx="755" cy="58" r="1.4" fill="#F4EDE4" class="w3" />
+    <circle cx="575" cy="68" r="1.0" fill="#E89B74" class="w2" />
+    <circle cx="792" cy="40" r="1.1" fill="#F4EDE4" class="w1" />
+
+    <!-- Far skyline layer -->
+    <path d="M0,260 L0,218 L48,218 L48,202 L92,202 L92,216 L150,216 L150,196 L196,196 L196,214 L265,214 L265,204 L320,204 L320,220 L410,220 L410,198 L455,198 L455,210 L515,210 L515,174 L558,174 L558,194 L596,194 L596,158 L644,158 L644,186 L688,186 L688,144 L734,144 L734,176 L776,176 L776,162 L818,162 L818,192 L840,192 L840,260 Z"
+          fill="#231711" opacity="0.92" />
+
+    <!-- Near skyline layer -->
+    <path d="M0,260 L0,234 L65,234 L65,222 L118,222 L118,238 L220,238 L220,226 L282,226 L282,238 L475,238 L475,212 L528,212 L528,224 L575,224 L575,186 L620,186 L620,210 L664,210 L664,172 L714,172 L714,202 L758,202 L758,184 L804,184 L804,214 L840,214 L840,260 Z"
+          fill="#170F0B" />
+
+    <!-- Soft warm skyline windows -->
+    <rect x="526" y="186" width="6" height="8" rx="1" fill="#D97757" class="w1" />
+    <rect x="538" y="186" width="6" height="8" rx="1" fill="#E89B74" class="w2" />
+    <rect x="606" y="168" width="6" height="8" rx="1" fill="#D97757" class="w2" />
+    <rect x="618" y="168" width="6" height="8" rx="1" fill="#F4EDE4" class="w3" />
+    <rect x="606" y="198" width="6" height="8" rx="1" fill="#D97757" class="w1" />
+    <rect x="676" y="184" width="7" height="9" rx="1" fill="#E89B74" class="w3" />
+    <rect x="690" y="184" width="7" height="9" rx="1" fill="#D97757" class="w1" />
+    <rect x="676" y="202" width="7" height="9" rx="1" fill="#D97757" class="w2" />
+    <rect x="698" y="156" width="6" height="8" rx="1" fill="#F4EDE4" class="w2" />
+    <rect x="712" y="156" width="6" height="8" rx="1" fill="#D97757" class="w1" />
+    <rect x="770" y="194" width="6" height="8" rx="1" fill="#E89B74" class="w1" />
+    <rect x="782" y="194" width="6" height="8" rx="1" fill="#D97757" class="w3" />
+    <rect x="488" y="222" width="5" height="7" rx="1" fill="#D97757" class="w3" />
+    <rect x="588" y="204" width="6" height="8" rx="1" fill="#E89B74" class="w2" />
+    <rect x="162" y="206" width="5" height="6" rx="1" fill="#D97757" class="w1" />
+    <rect x="424" y="208" width="5" height="6" rx="1" fill="#E89B74" class="w2" />
+
+    <!-- Right-side cozy coffee + code emblem -->
+    <g transform="translate(690, 52)">
+      <!-- Steam wisps -->
+      <path d="M24,18 C21,12 27,8 24,2" fill="none" stroke="#D97757" stroke-width="2" stroke-linecap="round" class="steam1" />
+      <path d="M35,16 C32,10 38,6 35,0" fill="none" stroke="#E89B74" stroke-width="2" stroke-linecap="round" class="steam2" />
+      <path d="M46,18 C43,12 49,8 46,2" fill="none" stroke="#D97757" stroke-width="2" stroke-linecap="round" class="steam3" />
+      <!-- Minimalist cup -->
+      <path d="M14,24 L56,24 L52,52 C51,58 46,62 40,62 L30,62 C24,62 19,58 18,52 Z"
+            fill="#2F2118" stroke="#D97757" stroke-width="2.2" stroke-linejoin="round" />
+      <path d="M55,30 C64,30 65,46 54,48" fill="none" stroke="#D97757" stroke-width="2.2" stroke-linecap="round" />
+      <text x="35" y="47" text-anchor="middle" class="mono" font-size="13" font-weight="700" fill="#F4EDE4">&lt;/&gt;</text>
+    </g>
+
+    <!-- Terminal prompt -->
+    <text x="42" y="48" class="mono" font-size="14" fill="#D97757">~ $</text>
+    <text x="74" y="48" class="mono" font-size="14" fill="#CBB8A6">whoami</text>
+    <rect x="132" y="36" width="8" height="15" rx="1.5" fill="#D97757" class="cursor" />
+
+    <!-- Main Identity -->
+    <text x="42" y="90" class="sans" font-size="30" font-weight="700" fill="#F4EDE4" letter-spacing="-0.4">Álvaro · VarasKentaki</text>
+    <text x="42" y="118" class="sans" font-size="15.5" fill="#D8C7B8">Estudiante de 2º DAW · Desarrollo Web &amp; Backend</text>
+
+    <!-- Divider -->
+    <rect x="42" y="135" width="430" height="1.5" fill="url(#accentLine)" />
+
+    <!-- Stack Pills -->
+    <g transform="translate(42, 154)">
+      <rect x="0" y="0" width="64" height="27" rx="13.5" fill="#2F2118" stroke="#6F4E37" stroke-width="1.2" />
+      <text x="32" y="18" text-anchor="middle" class="mono" font-size="12" fill="#F4EDE4">PHP</text>
+
+      <rect x="74" y="0" width="68" height="27" rx="13.5" fill="#2F2118" stroke="#6F4E37" stroke-width="1.2" />
+      <text x="108" y="18" text-anchor="middle" class="mono" font-size="12" fill="#F4EDE4">Java</text>
+
+      <rect x="152" y="0" width="102" height="27" rx="13.5" fill="#2F2118" stroke="#6F4E37" stroke-width="1.2" />
+      <text x="203" y="18" text-anchor="middle" class="mono" font-size="12" fill="#F4EDE4">JavaScript</text>
+
+      <rect x="264" y="0" width="78" height="27" rx="13.5" fill="#2F2118" stroke="#6F4E37" stroke-width="1.2" />
+      <text x="303" y="18" text-anchor="middle" class="mono" font-size="12" fill="#F4EDE4">Docker</text>
+
+      <rect x="352" y="0" width="90" height="27" rx="13.5" fill="#2F2118" stroke="#D97757" stroke-width="1.2" />
+      <text x="397" y="18" text-anchor="middle" class="mono" font-size="12" fill="#F4EDE4">IA Local</text>
+    </g>
+
+    <!-- Status footer -->
+    <circle cx="48" cy="222" r="4" fill="#D97757" class="status-dot" />
+    <text x="61" y="226" class="sans" font-size="12.5" fill="#CBB8A6">Disponible para prácticas · Café, código limpio y proyectos reales</text>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="838" height="258" rx="16" ry="16" fill="none" stroke="#6F4E37" stroke-opacity="0.7" stroke-width="1.5" />
+</svg>
