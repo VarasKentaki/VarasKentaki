@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 260" width="840" height="260" role="img" aria-label="Álvaro - VarasKentaki · Estudiante de 2º DAW">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 260" width="840" height="260" role="img" aria-label="Álvaro - alvaro-varas · Estudiante de 2º DAW">
   <defs>
     <linearGradient id="skyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#1E140F" />
@@ -119,7 +119,7 @@
     <rect x="132" y="36" width="8" height="15" rx="1.5" fill="#D97757" class="cursor" />
 
     <!-- Main Identity -->
-    <text x="42" y="90" class="sans" font-size="30" font-weight="700" fill="#F4EDE4" letter-spacing="-0.4">Álvaro · VarasKentaki</text>
+    <text x="42" y="90" class="sans" font-size="30" font-weight="700" fill="#F4EDE4" letter-spacing="-0.4">Álvaro · alvaro-varas</text>
     <text x="42" y="118" class="sans" font-size="15.5" fill="#D8C7B8">Estudiante de 2º DAW · Desarrollo Web &amp; Backend</text>
 
     <!-- Divider -->
